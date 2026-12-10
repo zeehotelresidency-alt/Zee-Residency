@@ -16,7 +16,7 @@ window.HOTEL_ZEE_SETTINGS = {
   // 3) Your Google rating, copied from your Google Business Profile.
   //    Leave as null until you copy the real numbers. Example: googleRating: 4.8,
   googleRating: 5.0,
-  googleReviewCount: 194,
+  googleReviewCount: 195,
 };
 
 /* Weekly and monthly prices (numbers only, no commas). 0 = "On request". */

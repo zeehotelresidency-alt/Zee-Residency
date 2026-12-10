@@ -28,8 +28,7 @@
 <link rel="icon" href="logo.png">
 <link rel="preload" as="image" href="images/hotel-zee-facade-johar-town.webp" type="image/webp">
 <link rel="stylesheet" href="app.css">
-<!-- Hotel structured data. Map pin: when you have the exact coordinates from Google Maps, add
-     "geo": {"@type": "GeoCoordinates", "latitude": 31.xxxx, "longitude": 74.xxxx} below. -->
+<!-- Hotel structured data (address, map pin, rooms, rating, profiles). -->
 <script type="application/ld+json" id="hz-schema-hotel">
 {
  "@context": "https://schema.org",
@@ -49,7 +48,12 @@
   "postalCode": "56000",
   "addressCountry": "PK"
  },
- "hasMap": "https://www.google.com/maps/search/?api=1&query=Hotel+Zee+%26+Residency+396+R2+Block+R2+Phase+2+Johar+Town+Lahore",
+ "hasMap": "https://maps.app.goo.gl/188uYHBRXE1HKpeo8",
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 31.4507133,
+  "longitude": 74.273632
+ },
  "image": [
   "https://www.zee-residency.com/images/hotel-zee-facade-johar-town.jpg"
  ],
@@ -146,8 +150,10 @@
   }
  ],
  "sameAs": [
+  "https://maps.app.goo.gl/188uYHBRXE1HKpeo8",
   "https://g.page/r/CW8Ed1F7juB5EBM/review",
   "https://www.instagram.com/hotelzee.residency",
+  "https://www.facebook.com/profile.php?id=61595725276382",
   "https://youtube.com/@zeeresidency.r2",
   "https://www.tiktok.com/@hotel.zee.residen"
  ],
@@ -230,7 +236,7 @@
  "aggregateRating": {
   "@type": "AggregateRating",
   "ratingValue": 5,
-  "reviewCount": 194,
+  "reviewCount": 195,
   "bestRating": 5
  },
  "url": "https://www.zee-residency.com/",
