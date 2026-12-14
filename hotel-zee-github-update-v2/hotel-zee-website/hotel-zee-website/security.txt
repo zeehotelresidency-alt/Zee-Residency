@@ -1,0 +1,5 @@
+Contact: https://wa.me/923250325333
+Contact: tel:+92-325-0325333
+Expires: 2027-12-14T00:00:00.000Z
+Preferred-Languages: en, ur
+Canonical: https://www.zee-residency.com/.well-known/security.txt
